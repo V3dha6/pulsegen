@@ -1,0 +1,19 @@
+# google-play-scraper
+# pandas
+# openai
+# langchain
+# langchain-openai
+# python-dotenv
+# chromadb
+# tabulate
+
+google-play-scraper
+pandas
+langchain
+langchain-community
+langchain-huggingface
+langchain-ollama
+sentence-transformers
+chromadb
+tabulate
+python-dotenv
